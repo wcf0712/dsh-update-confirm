@@ -14,17 +14,13 @@
 
 原先单独安装的版本号显示插件功能已经合并到这里；启用本插件后不需要再挂载旧的版本号显示插件。
 
-## 界面预览
+## 界面截图
 
-> 下面是根据当前版本的样式和文案重绘的预览图，用来说明效果；**不是从 DSH 桌面窗口截取的实机截图**。
+> 以下为中文界面实机截图；为保护隐私，只保留更新徽标和确认弹窗，确认框周围背景已替换为深色，不包含其他会话、账号或工作区信息。
 
-![更新徽标（中文）](docs/screenshots/badge-zh.png)
+![中文更新徽标](docs/screenshots/badge-zh.png)
 
-![确认升级弹窗（中文）](docs/screenshots/confirm-zh.png)
-
-![Update badge (English)](docs/screenshots/badge-en.png)
-
-![Confirmation dialog (English)](docs/screenshots/confirm-en.png)
+![中文确认升级弹窗](docs/screenshots/confirm-zh.png)
 
 ## 功能
 
