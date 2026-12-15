@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 - 2026-12-15
+
+- Added support for the English DSH Desktop update badge label (`Update`) in addition to Chinese (`新版本`).
+- Restricted the generic English label to the update guard sitting beside DSH's Settings trigger, so unrelated `Update` buttons are not intercepted.
+- Added Chinese and English UI preview images to the README.
+
 ## 0.3.0 - 2026-12-15
 
 - First release under the `dsh-update-confirm` name.

@@ -1,6 +1,6 @@
 {
   "name": "dsh-update-confirm",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "description": "Show the target version on the DSH desktop update badge and confirm before downloading.",
   "license": "MIT",
@@ -20,7 +20,8 @@
     "icon.svg",
     "README.md",
     "CHANGELOG.md",
-    "LICENSE"
+    "LICENSE",
+    "docs"
   ],
   "repository": {
     "type": "git",
