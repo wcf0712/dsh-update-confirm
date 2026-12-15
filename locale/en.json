@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Update confirmation and target version",
+    "description": "Shows the target version on the desktop update badge and asks for confirmation before a download starts. Canceling does not download."
+  }
+}

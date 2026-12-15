@@ -1,0 +1,4 @@
+# dsh-update-confirm bundle: adds the client-side confirmation guard.
+- insert:
+    - id: dsh-update-confirm
+      name: dsh-update-confirm
