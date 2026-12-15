@@ -63,6 +63,14 @@
 - `0.3.0-rc.2`：已对照官方 `deepseek-ai/deepseek-harness` 的 `dsh-v0.3.0-rc.2` 源码核对，更新桥、设置页“新版本”按钮结构及中文文案未变；未在 0.3.0 桌面运行时实际点击验证。
 - 插件不声明 `engines.dsh` 版本范围，也不按版本号硬拦截，只依赖运行时存在的更新桥和“新版本”徽标。未来版本如果改了这些位置或接口，插件不会显示、不会拦截，也不会抛出未处理异常，DSH 回到原生行为。
 
+## License
+
+MIT License. See [LICENSE](./LICENSE).
+
+Copyright (c) 2026 wcf0712.
+
+版本记录见 [CHANGELOG.md](./CHANGELOG.md)。
+
 ## English summary
 
 Shows the pending desktop update version on the "new version" badge and requires explicit confirmation before starting the download. It replaces the former version-display plugin. This is an unofficial plugin; it does not provide arbitrary version selection or change update channels. Install the directory as a DSH bundle. Runtime-tested on DSH Desktop 0.2.2-rc.5 for Windows; source-checked against the official dsh-v0.3.0-rc.2 tag. There is no DSH version gate: if a future release changes the update bridge or the badge, the plugin stays inert.

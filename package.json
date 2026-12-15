@@ -3,6 +3,7 @@
   "version": "0.3.0",
   "private": true,
   "description": "Show the target version on the DSH desktop update badge and confirm before downloading.",
+  "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -17,7 +18,24 @@
     "locale",
     "cordis.patch.yml",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wcf0712/dsh-update-confirm.git"
+  },
+  "homepage": "https://github.com/wcf0712/dsh-update-confirm#readme",
+  "bugs": {
+    "url": "https://github.com/wcf0712/dsh-update-confirm/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "desktop",
+    "update"
   ],
   "dsh": {
     "bundle": {
