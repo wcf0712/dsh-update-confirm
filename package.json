@@ -2,7 +2,8 @@
   "name": "dsh-update-confirm",
   "version": "0.3.1",
   "private": true,
-  "description": "Show the target version on the DSH desktop update badge and confirm before downloading.",
+  "description": "A safer update experience for DSH Desktop: show the target version on the update badge and require explicit confirmation before downloading.",
+  "author": "wcf0712",
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
@@ -19,6 +20,7 @@
     "cordis.patch.yml",
     "icon.svg",
     "README.md",
+    "README.en.md",
     "CHANGELOG.md",
     "LICENSE",
     "docs"
@@ -36,7 +38,10 @@
     "deepseek-harness",
     "plugin",
     "desktop",
-    "update"
+    "update",
+    "update-confirm",
+    "safe-update",
+    "deepseek"
   ],
   "dsh": {
     "bundle": {

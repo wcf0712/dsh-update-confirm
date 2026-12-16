@@ -1,0 +1,53 @@
+name: Feature request
+description: Suggest an improvement or a new use case for dsh-update-confirm.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Keep in mind that this plugin intentionally stays small and uses DSH's native updater.
+
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH Desktop version (optional)
+      placeholder: 0.2.2-rc.5
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem would this change solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)
+      description: Any other approaches or workarounds?
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context (optional)
+      description: Screenshots, mockups, or related links. Remove personal information first.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and the README first.
+          required: true
+        - label: I removed personal information from any attached files.
+          required: true
