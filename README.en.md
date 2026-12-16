@@ -15,6 +15,12 @@ English | [简体中文](./README.md)
 - **A deliberate confirmation step:** clicking the update badge first shows the target version and a plugin compatibility warning. Canceling, pressing Esc, or clicking the backdrop never starts the download.
 - **The native updater stays in charge:** after confirmation, DSH Desktop's own update flow downloads and installs the update. This plugin does not implement a second updater.
 
+## Demo
+
+![Update confirmation demo](docs/screenshots/demo-zh.gif)
+
+> An ~8-second demo cropped from an actual DSH Desktop `0.2.2-rc.5` screen recording. Only the update badge and confirmation dialog are shown; unrelated UI is hidden. The pending version shown in the recording is `0.3.0-rc.3`.
+
 ## Screenshots
 
 <img src="docs/screenshots/badge-zh.png" width="320" alt="Update badge showing: 新版本 0.3.0-rc.2">
