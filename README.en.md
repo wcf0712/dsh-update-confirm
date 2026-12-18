@@ -28,7 +28,7 @@ English | [简体中文](./README.md)
 
 > Real screenshots from the Chinese interface. Only the update badge and confirmation dialog are shown; other session, account, and workspace information has been cropped or removed.
 
-## Installation
+## Download and installation
 
 **This package is not published on npm yet.** Install it from a GitHub Release ZIP or directly from source.
 
@@ -48,6 +48,14 @@ git clone https://github.com/wcf0712/dsh-update-confirm.git
 ```
 
 Then choose that folder in the DSH Desktop plugin manager.
+
+## Usage
+
+1. Install and enable the plugin, then refresh or restart DSH Desktop.
+2. When DSH reports an available update, the update badge shows the target version (for example, `新版本 0.3.0-rc.2` or `Update 0.3.0-rc.2`).
+3. Click the update badge to open the "Upgrade to {version}?" confirmation dialog with the target version and the plugin compatibility warning.
+4. Click "Confirm upgrade" to let DSH's native updater download and install the update. "Cancel", pressing Esc, or clicking the backdrop does not start the download.
+5. If DSH is already up to date, the update badge will not appear; that is expected.
 
 ## How it works
 
